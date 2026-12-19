@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Chinese (Traditional) translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">EasySource</string>
+    <string name="app_name">EasySource Beta</string>
     <string name="try_switcher">切換音源</string>
     <string name="sources">音源</string>
     <string name="sources_hint">依 MODE / SRC 鍵循環的順序排列。關閉：略過。</string>

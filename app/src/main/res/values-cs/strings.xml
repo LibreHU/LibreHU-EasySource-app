@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Czech translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">EasySource</string>
+    <string name="app_name">EasySource Beta</string>
     <string name="try_switcher">Přepnout zdroj</string>
     <string name="sources">Zdroje</string>
     <string name="sources_hint">V pořadí, v jakém je prochází tlačítko MODE / SRC. Vypnuto: přeskočeno.</string>

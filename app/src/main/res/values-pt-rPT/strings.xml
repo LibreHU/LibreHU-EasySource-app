@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Portuguese (Portugal) translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">EasySource</string>
+    <string name="app_name">EasySource Beta</string>
     <string name="try_switcher">Mudar de fonte</string>
     <string name="sources">Fontes</string>
     <string name="sources_hint">Pela ordem em que a tecla MODE / SRC as percorre. Desativada: ignorada.</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Vietnamese translation (LibreHU). Corrections welcome: https://github.com/LibreHU -->
 <resources>
-    <string name="app_name">EasySource</string>
+    <string name="app_name">EasySource Beta</string>
     <string name="try_switcher">Đổi nguồn</string>
     <string name="sources">Nguồn</string>
     <string name="sources_hint">Theo thứ tự phím MODE / SRC lần lượt chuyển qua. Tắt: bỏ qua.</string>
