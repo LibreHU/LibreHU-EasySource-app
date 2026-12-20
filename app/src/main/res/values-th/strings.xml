@@ -19,7 +19,7 @@
     <string name="access_missing">สิทธิ์เข้าถึงการแจ้งเตือนช่วยให้ EasySource หยุดแหล่งเสียงอื่นชั่วคราว และเริ่มแหล่งเสียงได้โดยไม่ต้องเปิดแอป</string>
     <string name="access_open">ให้สิทธิ์</string>
     <string name="wheel">พวงมาลัย</string>
-    <string name="wheel_hint">ในแอปปุ่มบนพวงมาลัย ตั้งปุ่ม MODE / SRC เป็น \"เปิดแอป\" → EasySource (ตัวเลือกแหล่งเสียง) กดแต่ละครั้งจะแสดงแหล่งเสียงถัดไป ซึ่งจะเริ่มหลังหน่วงเวลาด้านบน หรือทันทีเมื่อกด OK / เล่น ▶▶ / ◀◀ ก็เลื่อนในรายการได้ แอปอื่นสามารถเปิดตัวเลือกได้:</string>
+    <string name="wheel_hint">ในแอปปุ่มบนพวงมาลัย ตั้งปุ่ม MODE / SRC เป็น \"เปิดแอป\" → EasySource (ตัวเลือกแหล่งเสียง) กดแต่ละครั้งจะแสดงแหล่งเสียงถัดไป ซึ่งจะเริ่มหลังหน่วงเวลาด้านบน หรือทันทีเมื่อกด OK / เล่น ▶▶ / ◀◀ ก็เลื่อนในรายการได้</string>
     <string name="switcher_title">แหล่งเสียง</string>
     <string name="switcher_hint">MODE / ▶▶ : ถัดไป · ◀◀ : ก่อนหน้า · เริ่มใน %1$d วินาที</string>
     <string name="info_title">ข้อมูล</string>
@@ -34,4 +34,14 @@
     <string name="info_others">โค้ด ทรัพยากร และข้อมูลจากโครงการอื่น</string>
     <string name="info_others_hint">แตะรายการเพื่ออ่านสัญญาอนุญาต</string>
     <string name="info_close">ปิด</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">กลับ</string>
+    <string name="kit_options">ตัวเลือก</string>
+    <string name="kit_on">เปิด</string>
+    <string name="kit_off">ปิด</string>
+    <string name="kit_page">หน้า %1$d จาก %2$d</string>
+    <string name="move_up">เลื่อนขึ้น</string>
+    <string name="move_down">เลื่อนลง</string>
+    <string name="remove_source">นำแหล่งนี้ออก</string>
+    <string name="remove_confirm">กดอีกครั้งเพื่อนำออก</string>
 </resources>

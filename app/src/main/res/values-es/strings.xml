@@ -19,7 +19,7 @@
     <string name="access_missing">El acceso a notificaciones permite a EasySource pausar las otras fuentes e iniciar una sin abrirla.</string>
     <string name="access_open">Conceder acceso</string>
     <string name="wheel">Volante</string>
-    <string name="wheel_hint">En Mandos del volante, asigna a la tecla MODE / SRC «Abrir una app» → EasySource (selector de fuente). Cada pulsación muestra la fuente siguiente; empieza tras el retardo de arriba, o al instante con OK / reproducir. ▶▶ / ◀◀ también recorren la lista. Otras apps pueden abrir el selector:</string>
+    <string name="wheel_hint">En Mandos del volante, asigna a la tecla MODE / SRC «Abrir una app» → EasySource (selector de fuente). Cada pulsación muestra la fuente siguiente; empieza tras el retardo de arriba, o al instante con OK / reproducir. ▶▶ / ◀◀ también recorren la lista.</string>
     <string name="switcher_title">Fuente</string>
     <string name="switcher_hint">MODE / ▶▶ : siguiente · ◀◀ : anterior · empieza en %1$d s</string>
     <string name="info_title">Información</string>
@@ -34,4 +34,14 @@
     <string name="info_others">Código, recursos y datos de otros proyectos</string>
     <string name="info_others_hint">Toca uno para leer su licencia.</string>
     <string name="info_close">Cerrar</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">Atrás</string>
+    <string name="kit_options">Opciones</string>
+    <string name="kit_on">SÍ</string>
+    <string name="kit_off">NO</string>
+    <string name="kit_page">Página %1$d de %2$d</string>
+    <string name="move_up">Subir</string>
+    <string name="move_down">Bajar</string>
+    <string name="remove_source">Quitar esta fuente</string>
+    <string name="remove_confirm">Pulsa otra vez para quitar</string>
 </resources>

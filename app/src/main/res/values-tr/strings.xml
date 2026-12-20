@@ -19,7 +19,7 @@
     <string name="access_missing">Bildirim erişimi, EasySource\'un diğer kaynakları duraklatmasını ve bir kaynağı açmadan başlatmasını sağlar.</string>
     <string name="access_open">Erişim ver</string>
     <string name="wheel">Direksiyon</string>
-    <string name="wheel_hint">Direksiyon kumandaları uygulamasında MODE / SRC tuşunu \"Bir uygulama aç\" → EasySource (kaynak seçici) olarak ayarlayın. Her basış sonraki kaynağı gösterir; yukarıdaki gecikmeden sonra ya da OK / oynat ile hemen başlar. ▶▶ / ◀◀ de listede gezinir. Diğer uygulamalar seçiciyi açabilir:</string>
+    <string name="wheel_hint">Direksiyon kumandaları uygulamasında MODE / SRC tuşunu \"Bir uygulama aç\" → EasySource (kaynak seçici) olarak ayarlayın. Her basış sonraki kaynağı gösterir; yukarıdaki gecikmeden sonra ya da OK / oynat ile hemen başlar. ▶▶ / ◀◀ de listede gezinir.</string>
     <string name="switcher_title">Kaynak</string>
     <string name="switcher_hint">MODE / ▶▶ : sonraki · ◀◀ : önceki · %1$d sn içinde başlar</string>
     <string name="info_title">Bilgi</string>
@@ -34,4 +34,14 @@
     <string name="info_others">Diğer projelerin kodu, kaynakları ve verileri</string>
     <string name="info_others_hint">Lisansını okumak için birine dokunun.</string>
     <string name="info_close">Kapat</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">Geri</string>
+    <string name="kit_options">Seçenekler</string>
+    <string name="kit_on">AÇIK</string>
+    <string name="kit_off">KAPALI</string>
+    <string name="kit_page">Sayfa %1$d / %2$d</string>
+    <string name="move_up">Yukarı taşı</string>
+    <string name="move_down">Aşağı taşı</string>
+    <string name="remove_source">Bu kaynağı kaldır</string>
+    <string name="remove_confirm">Kaldırmak için tekrar basın</string>
 </resources>

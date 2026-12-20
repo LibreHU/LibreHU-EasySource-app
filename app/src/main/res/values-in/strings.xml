@@ -19,7 +19,7 @@
     <string name="access_missing">Akses notifikasi memungkinkan EasySource menjeda sumber lain dan memulai satu sumber tanpa membukanya.</string>
     <string name="access_open">Beri akses</string>
     <string name="wheel">Setir</string>
-    <string name="wheel_hint">Di Tombol setir, setel tombol MODE / SRC ke \"Buka aplikasi\" → EasySource (pemilih sumber). Setiap tekanan menampilkan sumber berikutnya; sumber dimulai setelah jeda di atas, atau langsung dengan OK / putar. ▶▶ / ◀◀ juga menelusuri daftar. Aplikasi lain dapat membuka pemilih:</string>
+    <string name="wheel_hint">Di Tombol setir, setel tombol MODE / SRC ke \"Buka aplikasi\" → EasySource (pemilih sumber). Setiap tekanan menampilkan sumber berikutnya; sumber dimulai setelah jeda di atas, atau langsung dengan OK / putar. ▶▶ / ◀◀ juga menelusuri daftar.</string>
     <string name="switcher_title">Sumber</string>
     <string name="switcher_hint">MODE / ▶▶ : berikutnya · ◀◀ : sebelumnya · mulai dalam %1$d dtk</string>
     <string name="info_title">Info</string>
@@ -34,4 +34,14 @@
     <string name="info_others">Kode, sumber daya, dan data proyek lain</string>
     <string name="info_others_hint">Ketuk salah satu untuk membaca lisensinya.</string>
     <string name="info_close">Tutup</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">Kembali</string>
+    <string name="kit_options">Opsi</string>
+    <string name="kit_on">NYALA</string>
+    <string name="kit_off">MATI</string>
+    <string name="kit_page">Halaman %1$d dari %2$d</string>
+    <string name="move_up">Naikkan</string>
+    <string name="move_down">Turunkan</string>
+    <string name="remove_source">Hapus sumber ini</string>
+    <string name="remove_confirm">Tekan lagi untuk menghapus</string>
 </resources>

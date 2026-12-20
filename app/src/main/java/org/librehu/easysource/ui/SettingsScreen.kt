@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -38,25 +39,30 @@ import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.graphics.drawable.toBitmap
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.delay
 import org.librehu.easysource.R
 import org.librehu.easysource.SourceSwitcher
 import org.librehu.easysource.data.Source
@@ -175,12 +181,6 @@ private fun SettingsList(
         item {
             Card(stringResource(R.string.wheel)) {
                 Text(stringResource(R.string.wheel_hint), color = CarColors.TextDim, fontSize = 15.sp)
-                Text(
-                    "org.librehu.easysource/.SwitcherActivity\norg.librehu.easysource.action.NEXT · .PREVIOUS",
-                    color = CarColors.Text,
-                    fontSize = 14.sp,
-                    fontFamily = FontFamily.Monospace,
-                )
             }
         }
         item { Pill(stringResource(R.string.info_title), icon = Icons.Default.Info) { info = true } }
@@ -211,22 +211,49 @@ private fun SourceRow(
         Spacer(Modifier.width(14.dp))
         Column(Modifier.weight(1f)) {
             Text(s.label, color = CarColors.Text, fontSize = 18.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            Text(
-                if (s.type == SourceType.AUX) stringResource(R.string.aux_hint) else s.packageName,
-                color = CarColors.TextDim,
-                fontSize = 13.sp,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-            )
+            if (s.type == SourceType.AUX) {
+                Text(
+                    stringResource(R.string.aux_hint),
+                    color = CarColors.TextDim,
+                    fontSize = 13.sp,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
         }
-        RoundButton(Icons.Default.KeyboardArrowUp, enabled = !first, onClick = onUp)
-        RoundButton(Icons.Default.KeyboardArrowDown, enabled = !last, onClick = onDown)
+        RoundButton(Icons.Default.KeyboardArrowUp, stringResource(R.string.move_up), enabled = !first, onClick = onUp)
+        RoundButton(Icons.Default.KeyboardArrowDown, stringResource(R.string.move_down), enabled = !last, onClick = onDown)
         Switch(
             checked = s.enabled,
             onCheckedChange = onToggle,
             colors = SwitchDefaults.colors(checkedTrackColor = CarColors.Accent, checkedThumbColor = CarColors.OnAccent),
         )
-        RoundButton(Icons.Default.Close, onClick = onRemove)
+        Spacer(Modifier.width(24.dp))
+        // A source is removed only with a second press within 4 s (like Dashcam's delete); the first press says so.
+        var armed by remember { mutableStateOf(false) }
+        LaunchedEffect(armed) {
+            if (armed) {
+                delay(4_000)
+                armed = false
+            }
+        }
+        if (armed) {
+            Box(
+                Modifier
+                    .heightIn(min = KIT_TARGET)
+                    .clip(if (carStyled) androidx.compose.ui.graphics.RectangleShape else RoundedCornerShape(38.dp))
+                    .background(REMOVE_RED)
+                    .kitFocus()
+                    .clickable(role = Role.Button) {
+                        armed = false
+                        onRemove()
+                    }.padding(horizontal = 18.dp)
+                    .semantics { liveRegion = LiveRegionMode.Polite },
+                contentAlignment = Alignment.Center,
+            ) { Text(stringResource(R.string.remove_confirm), color = Color.White, fontSize = 18.sp, maxLines = 2) }
+        } else {
+            RoundButton(Icons.Default.Close, stringResource(R.string.remove_source)) { armed = true }
+        }
     }
 }
 
@@ -301,17 +328,23 @@ private fun SourceIcon(s: Source) {
     }
 }
 
+
+/** Material 3 baseline error colour; white text on it is 6.5:1. */
+private val REMOVE_RED = Color(0xFFB3261E)
+
 @Composable
 private fun RoundButton(
     icon: ImageVector,
+    description: String,
     enabled: Boolean = true,
     onClick: () -> Unit,
 ) {
     Box(
-        Modifier.size(48.dp).clip(CircleShape).clickable(enabled = enabled, onClick = onClick),
+        Modifier.size(KIT_TARGET).clip(CircleShape).kitFocus().clickable(enabled = enabled, role = Role.Button, onClick = onClick),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(icon, null, tint = if (enabled) CarColors.Text else CarColors.SurfaceHigh)
+        // Off (first or last line): TextDim keeps the arrow visible (SurfaceHigh was 1.2:1 on the line).
+        Icon(icon, description, tint = if (enabled) CarColors.Text else CarColors.TextDim.copy(alpha = 0.5f), modifier = Modifier.size(34.dp))
     }
 }
 
@@ -324,7 +357,7 @@ private fun SwitchRow(
 ) {
     if (carStyled) return StyledSwitchRow(title, subtitle, checked, onChange = onChange)
     Row(
-        Modifier.fillMaxWidth().heightIn(min = 56.dp).clickable { onChange(!checked) },
+        Modifier.fillMaxWidth().heightIn(min = KIT_TARGET).kitFocus().toggleable(value = checked, role = Role.Switch) { onChange(it) },
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(Modifier.weight(1f)) {
@@ -333,7 +366,7 @@ private fun SwitchRow(
         }
         Switch(
             checked = checked,
-            onCheckedChange = onChange,
+            onCheckedChange = null,
             colors = SwitchDefaults.colors(checkedTrackColor = CarColors.Accent, checkedThumbColor = CarColors.OnAccent),
         )
     }
@@ -369,9 +402,11 @@ private fun Pill(
     Row(
         Modifier
             .heightIn(min = 48.dp)
-            .clip(RoundedCornerShape(50))
+            .heightIn(min = KIT_TARGET)
+                .clip(RoundedCornerShape(50))
             .background(if (selected) CarColors.Accent else CarColors.SurfaceHigh)
-            .clickable(onClick = onClick)
+            .kitFocus().kitSelected(selected)
+                .clickable(role = Role.Button, onClick = onClick)
             .padding(horizontal = 20.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {

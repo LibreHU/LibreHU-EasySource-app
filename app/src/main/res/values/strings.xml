@@ -18,7 +18,7 @@
     <string name="access_missing">Notification access lets EasySource pause the other sources and start one without opening it.</string>
     <string name="access_open">Grant access</string>
     <string name="wheel">Steering wheel</string>
-    <string name="wheel_hint">In LibreHU Touches, set the MODE / SRC key to \"Open an app\" → EasySource (source picker). Each press shows the next source; it starts after the delay above, or at once with OK / play. ▶▶ / ◀◀ move in the list too. Other apps can start the picker:</string>
+    <string name="wheel_hint">In LibreHU Touches, set the MODE / SRC key to \"Open an app\" → EasySource (source picker). Each press shows the next source; it starts after the delay above, or at once with OK / play. ▶▶ / ◀◀ move in the list too.</string>
     <string name="switcher_title">Source</string>
     <string name="switcher_hint">MODE / ▶▶ : next · ◀◀ : previous · starts in %1$d s</string>
     <string name="info_title">Info</string>
@@ -33,4 +33,14 @@
     <string name="info_others">Code, resources and data of other projects</string>
     <string name="info_others_hint">Tap one to read its licence.</string>
     <string name="info_close">Close</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">Back</string>
+    <string name="kit_options">Options</string>
+    <string name="kit_on">ON</string>
+    <string name="kit_off">OFF</string>
+    <string name="kit_page">Page %1$d of %2$d</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="remove_source">Remove this source</string>
+    <string name="remove_confirm">Press again to remove</string>
 </resources>

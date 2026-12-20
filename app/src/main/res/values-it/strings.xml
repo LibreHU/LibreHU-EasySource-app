@@ -19,7 +19,7 @@
     <string name="access_missing">L\'accesso alle notifiche permette a EasySource di mettere in pausa le altre sorgenti e di avviarne una senza aprirla.</string>
     <string name="access_open">Concedi l\'accesso</string>
     <string name="wheel">Volante</string>
-    <string name="wheel_hint">In Comandi al volante, imposta il tasto MODE / SRC su «Apri un\'app» → EasySource (selettore di sorgente). Ogni pressione mostra la sorgente successiva; parte dopo il ritardo qui sopra, o subito con OK / play. Anche ▶▶ / ◀◀ scorrono l\'elenco. Altre app possono aprire il selettore:</string>
+    <string name="wheel_hint">In Comandi al volante, imposta il tasto MODE / SRC su «Apri un\'app» → EasySource (selettore di sorgente). Ogni pressione mostra la sorgente successiva; parte dopo il ritardo qui sopra, o subito con OK / play. Anche ▶▶ / ◀◀ scorrono l\'elenco.</string>
     <string name="switcher_title">Sorgente</string>
     <string name="switcher_hint">MODE / ▶▶ : successiva · ◀◀ : precedente · parte tra %1$d s</string>
     <string name="info_title">Info</string>
@@ -34,4 +34,14 @@
     <string name="info_others">Codice, risorse e dati di altri progetti</string>
     <string name="info_others_hint">Toccane uno per leggerne la licenza.</string>
     <string name="info_close">Chiudi</string>
+    <!-- LibreHU car kit (CarKit.kt): names and states for screen readers -->
+    <string name="kit_back">Indietro</string>
+    <string name="kit_options">Opzioni</string>
+    <string name="kit_on">SÌ</string>
+    <string name="kit_off">NO</string>
+    <string name="kit_page">Pagina %1$d di %2$d</string>
+    <string name="move_up">Sposta su</string>
+    <string name="move_down">Sposta giù</string>
+    <string name="remove_source">Rimuovi questa sorgente</string>
+    <string name="remove_confirm">Premi di nuovo per rimuovere</string>
 </resources>
