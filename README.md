@@ -86,8 +86,8 @@ Les écrans prennent aussi la **mise en page** de ces styles (éléments communs
 cadre du style (**Modularer Infotainment-Baukasten** : Retour encadré, titre sur un trait de la couleur d'accent,
 groupes titrés, interrupteurs en barres gris clair à case carrée, touches encadrées, touches du bas « Changer de
 source » et « Ajouter une source » ; **LHU-Link** : titre, groupes encadrés, interrupteurs ON | OFF à trait rouge,
-barre du bas Retour / Changer de source / Options) ; le **sélecteur de source** en tuiles d'usine (trait d'accent,
-choix encadré) ou en tuiles encadrées éclairées par le bas. Aucun logo, nom, icône, police ni image d'un constructeur.
+barre du bas Retour / Changer de source / Options). Le **sélecteur de source** garde toujours son panneau Material 3
+Expressive et ne prend du launcher que le mode clair / sombre et la couleur. Aucun logo, nom, icône, police ni image d'un constructeur.
 
 **Style rétro et police de LibreHU Launcher** : quand le launcher est en style rétro (les couleurs d'un afficheur
 d'autoradio tirées de sa couleur d'accent, couleur RGB comprise), cette appli prend sa palette (jour ou nuit) ; quand
