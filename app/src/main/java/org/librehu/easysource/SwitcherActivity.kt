@@ -76,6 +76,7 @@ class SwitcherActivity : ComponentActivity() {
                     sources = sources.value,
                     selected = selected.intValue,
                     remaining = remaining.intValue,
+                    total = store.settings.value.confirmDelayS,
                     onSelect = { index ->
                         selected.intValue = index
                         confirm()

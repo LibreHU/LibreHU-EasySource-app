@@ -4,7 +4,8 @@ Changer de source d'un appui au volant, sur autoradios Jancar / Autochips AC8257
 Bluetooth, entrée AUX, applis de musique… Thème clair / sombre et couleur d'accent de
 [LibreHU Launcher](https://github.com/LibreHU/LibreHU-Launcher-App).
 
-- **Sélecteur** plein écran par-dessus l'appli en cours, grandes tuiles : chaque appui sur **MODE / SRC** affiche la
+- **Sélecteur** par-dessus l'appli en cours, panneau Material 3 Expressive à grandes tuiles, à la couleur du launcher
+  (un appui à côté du panneau le ferme) : chaque appui sur **MODE / SRC** affiche la
   source suivante, qui démarre après quelques secondes sans touche (réglable) ou tout de suite avec OK / lecture ;
   ▶▶ / ◀◀ parcourent aussi la liste, ▶‖ valide ; au toucher, une tuile démarre aussitôt. **Molette du volant** :
   les touches du volant que LibreHU-service transforme en touches média (▶▶ / ◀◀ / ▶‖) partent vers les sessions
@@ -29,10 +30,10 @@ Bluetooth, entrée AUX, applis de musique… Thème clair / sombre et couleur d'
 | | |
 |---|---|
 | ![Réglages](docs/screenshots/settings.png)<br>Réglages | ![Réglages (2)](docs/screenshots/settings-2.png)<br>Réglages (2) |
-| ![Style Modularer Infotainment-Baukasten](docs/screenshots/style-mib.png)<br>Style Modularer Infotainment-Baukasten | ![Sélecteur, style Modularer Infotainment-Baukasten](docs/screenshots/style-mib-switcher.png)<br>Sélecteur, style Modularer Infotainment-Baukasten |
-| ![Style LHU-Link](docs/screenshots/style-lhu-link.png)<br>Style LHU-Link | ![Sélecteur, style LHU-Link](docs/screenshots/style-lhu-link-switcher.png)<br>Sélecteur, style LHU-Link |
+| ![Style Modularer Infotainment-Baukasten](docs/screenshots/style-mib.png)<br>Style Modularer Infotainment-Baukasten | ![Style LHU-Link](docs/screenshots/style-lhu-link.png)<br>Style LHU-Link |
+| ![Sélecteur, sombre](docs/screenshots/switcher-dark.png)<br>Sélecteur, sombre | ![Sélecteur, clair](docs/screenshots/switcher-light.png)<br>Sélecteur, clair |
 
-Captures sur l'émulateur Android 9 (1280×720, 160 dpi comme l'autoradio), sans autoradio branché : les valeurs du véhicule et de la MCU sont vides. Refaites-les avec l'action **Screenshots** de [LibreHU-OTA-app](https://github.com/LibreHU/LibreHU-OTA-app/tree/main/screenshots). Galerie : [librehu.github.io/screenshots/easysource.html](https://librehu.github.io/screenshots/easysource.html).
+Sélecteur : rendu de l'écran à 1280×720. Autres captures : émulateur Android 9 (1280×720, 160 dpi comme l'autoradio), sans autoradio branché : les valeurs du véhicule et de la MCU sont vides. Refaites-les avec l'action **Screenshots** de [LibreHU-OTA-app](https://github.com/LibreHU/LibreHU-OTA-app/tree/main/screenshots). Galerie : [librehu.github.io/screenshots/easysource.html](https://librehu.github.io/screenshots/easysource.html).
 
 ## Sur une touche du volant
 
